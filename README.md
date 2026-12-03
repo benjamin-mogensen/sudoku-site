@@ -2,8 +2,8 @@
 
 Public host for the two pages App Store Connect requires:
 
-- <https://benjamin-mogensen.github.io/sudoku-no-ads-site/support.html>
-- <https://benjamin-mogensen.github.io/sudoku-no-ads-site/privacy.html>
+- <https://benjamin-mogensen.github.io/sudoku-site/support.html>
+- <https://benjamin-mogensen.github.io/sudoku-site/privacy.html>
 
 Static site, no build step and no frameworks, served by GitHub Pages from `main` at `/`.
 Every page is self-contained: inline CSS and system fonts only, with no scripts, analytics, cookies,
