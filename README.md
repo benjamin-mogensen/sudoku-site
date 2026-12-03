@@ -28,10 +28,9 @@ behaviour or policy changes, and keep the App Store privacy answers in step with
 
 ## Known gaps
 
-- **TODO — support address.** There is no published support email yet, so both pages use the App Store
-  product-page route ("Support is available through the App Store product page") and carry a
-  `TODO` comment in the HTML. When an address exists, replace the wording in `support.html` and
-  `privacy.html` with a single `mailto:` link and remove those comments.
+- **Support address.** `ben.ryder.mogensen@icloud.com` is published as a `mailto:` link on
+  `support.html` and in the Contact section of `privacy.html`. If the address changes, update those
+  two pages and the copy in the app repo (`Publish/Privacy/PrivacyPolicy.md` / `.html`).
 - **TODO — App Store link.** The app has no App Store ID yet. `index.html` states that the download
   link will appear once the app is available, and carries a `TODO` comment for the real product URL.
   Do not add an App Store badge until the app exists.
