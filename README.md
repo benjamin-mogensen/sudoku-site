@@ -1,0 +1,66 @@
+# Sudoku – No Adds! — support & privacy
+
+Public host for the two pages App Store Connect requires:
+
+- <https://benjamin-mogensen.github.io/sudoku-no-ads-site/support.html>
+- <https://benjamin-mogensen.github.io/sudoku-no-ads-site/privacy.html>
+
+Static site, no build step and no frameworks, served by GitHub Pages from `main` at `/`.
+Every page is self-contained: inline CSS and system fonts only, with no scripts, analytics, cookies,
+external fonts, CDNs or third-party requests of any kind.
+
+Source of truth for the wording lives in the private
+[`SudokuNoAdds`](https://github.com/benjamin-mogensen/SudokuNoAdds) repo:
+`docs/privacy-policy.md` and `docs/app-store-submission.md`. Update this site whenever the app's
+behaviour or policy changes, and keep the App Store privacy answers in step with it.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `index.html` | Landing page: app icon, description, screenshots, links to Support and Privacy |
+| `support.html` | App Store "Support URL" — contact route and FAQ |
+| `privacy.html` | App Store "Privacy Policy URL" — the policy from `docs/privacy-policy.md` |
+| `images/icon.png` | 512×512 app icon, downscaled from `Publish/CreativeAssets/final/sudoku_icon_1024.png` |
+| `images/01-game.png` | Screenshot: puzzle in progress (900 px wide, from `Publish/Screenshots/iphone-6.3/`) |
+| `images/03-victory.png` | Screenshot: victory card with best time |
+| `images/04-records.png` | Screenshot: records per difficulty |
+
+## Known gaps
+
+- **TODO — support address.** There is no published support email yet, so both pages use the App Store
+  product-page route ("Support is available through the App Store product page") and carry a
+  `TODO` comment in the HTML. When an address exists, replace the wording in `support.html` and
+  `privacy.html` with a single `mailto:` link and remove those comments.
+- **TODO — App Store link.** The app has no App Store ID yet. `index.html` states that the download
+  link will appear once the app is available, and carries a `TODO` comment for the real product URL.
+  Do not add an App Store badge until the app exists.
+
+## Deploying
+
+```bash
+git add -A && git commit -m "doc: update support page"
+git push
+```
+
+GitHub Pages rebuilds automatically from `main`.
+
+## Refreshing the artwork
+
+Screenshots and the icon come from the game repo. After regenerating them there, downscale for the
+web (max 900 px wide for screenshots) and keep PNG:
+
+```bash
+python3 - <<'PY'
+from PIL import Image
+import os
+src = "../SudokuNoAdds"
+out = "images"
+icon = Image.open(f"{src}/Publish/CreativeAssets/final/sudoku_icon_1024.png").convert("RGB")
+icon.resize((512, 512), Image.LANCZOS).save(f"{out}/icon.png", "PNG", optimize=True)
+for name in ("01-game", "03-victory", "04-records"):
+    im = Image.open(f"{src}/Publish/Screenshots/iphone-6.3/iphone-6.3_{name}.png").convert("RGB")
+    w, h = im.size
+    im.resize((900, round(h * 900 / w)), Image.LANCZOS).save(f"{out}/{name}.png", "PNG", optimize=True)
+PY
+```

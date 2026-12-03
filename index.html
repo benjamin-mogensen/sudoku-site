@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku – No Adds!</title>
+<meta name="description" content="A calm, complete Sudoku game for iPhone and iPad. One thousand puzzles, five difficulties, and nothing in your way — no ads, no accounts, no tracking.">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --ink: #23364A;
+    --ink-soft: #4E6379;
+    --paper: #F6F2E9;
+    --card: #FFFDF8;
+    --blue: #7896AD;
+    --link: #3D5A73;
+    --ochre: #D9B66F;
+    --rule: rgba(35, 54, 74, .14);
+    --shadow: rgba(35, 54, 74, .16);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #EDF1F5;
+      --ink-soft: #AFBDCB;
+      --paper: #16212C;
+      --card: #1E2C3A;
+      --blue: #7896AD;
+      --link: #A8C3D8;
+      --ochre: #D9B66F;
+      --rule: rgba(237, 241, 245, .14);
+      --shadow: rgba(0, 0, 0, .45);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 56rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; text-align: center; }
+  .icon {
+    width: 112px; height: 112px; border-radius: 25px;
+    box-shadow: 0 10px 24px var(--shadow);
+    display: inline-block; vertical-align: middle;
+  }
+  h1 { font-size: 2.1rem; line-height: 1.15; margin: 1.25rem 0 .5rem; letter-spacing: -.02em; }
+  .lede { font-size: 1.15rem; color: var(--ink-soft); max-width: 36rem; margin: 0 auto; }
+  .promise {
+    display: inline-block; margin-top: 1.5rem; padding: .55rem 1.1rem;
+    border-radius: 999px; border: 1px solid var(--rule);
+    background: color-mix(in srgb, var(--blue) 22%, transparent);
+    font-size: .95rem; font-weight: 600; letter-spacing: .01em;
+  }
+  .shots {
+    display: flex; gap: 1rem; justify-content: center; align-items: flex-start;
+    margin: 2.75rem 0 0; flex-wrap: nowrap; overflow-x: auto;
+    padding-bottom: .75rem; scroll-snap-type: x mandatory;
+  }
+  .shots img {
+    width: min(30%, 240px); min-width: 150px; height: auto; border-radius: 22px;
+    box-shadow: 0 12px 30px var(--shadow); scroll-snap-align: center;
+    background: var(--card);
+  }
+  .soon { margin: 2rem auto 0; max-width: 34rem; color: var(--ink-soft); font-size: .95rem; }
+  .links { margin-top: 2.5rem; display: flex; gap: 1.75rem; justify-content: center; flex-wrap: wrap; }
+  a { color: var(--link); }
+  .links a {
+    font-weight: 600; text-decoration: none;
+    border-bottom: 2px solid color-mix(in srgb, var(--ochre) 70%, transparent);
+    padding-bottom: 1px;
+  }
+  .links a:hover, .links a:focus-visible { border-bottom-color: var(--ochre); }
+  :focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; }
+  footer { margin-top: 3.5rem; font-size: .9rem; color: var(--ink-soft); }
+  @media (max-width: 480px) {
+    .wrap { padding-top: 2.5rem; }
+    .shots { justify-content: flex-start; }
+    .shots img { width: 62%; }
+    .promise { font-size: .9rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <img class="icon" src="images/icon.png" alt="Sudoku – No Adds! app icon" width="112" height="112">
+    <h1>Sudoku – No Adds!</h1>
+    <p class="lede">A calm, complete Sudoku game for iPhone and iPad. One thousand checked puzzles,
+    five difficulties, and nothing between you and the grid.</p>
+    <p class="promise">No ads · No accounts · No tracking · One purchase · Play offline</p>
+
+    <div class="shots" aria-label="Screenshots from the game">
+      <img src="images/01-game.png" alt="A puzzle in progress with selected cell, matching digits and pencil marks" loading="lazy" width="900" height="1957">
+      <img src="images/03-victory.png" alt="The victory card showing a solved Easy puzzle in 05:12 and a new best time" loading="lazy" width="900" height="1957">
+      <img src="images/04-records.png" alt="Records screen listing best time, recent average and completed count per difficulty" loading="lazy" width="900" height="1957">
+    </div>
+
+    <p class="soon">In final preparation for the App Store. The download link will appear here once
+    the app is available.</p>
+    <!-- TODO: add the App Store product link here once the app has an App Store ID. -->
+
+    <nav class="links" aria-label="Site">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <footer>© 2026 Benjamin Mogensen</footer>
+  </main>
+</body>
+</html>
