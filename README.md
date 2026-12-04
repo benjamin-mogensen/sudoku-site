@@ -1,4 +1,4 @@
-# Sudoku – No Adds! — support & privacy
+# Sudoku – No Ads! — support & privacy
 
 Public host for the two pages App Store Connect requires:
 
@@ -10,7 +10,7 @@ Every page is self-contained: inline CSS and system fonts only, with no scripts,
 external fonts, CDNs or third-party requests of any kind.
 
 Source of truth for the wording lives in the private
-[`SudokuNoAdds`](https://github.com/benjamin-mogensen/SudokuNoAdds) repo:
+[`SudokuNoAds`](https://github.com/benjamin-mogensen/SudokuNoAds) repo:
 `docs/privacy-policy.md` and `docs/app-store-submission.md`. Update this site whenever the app's
 behaviour or policy changes, and keep the App Store privacy answers in step with it.
 
@@ -53,7 +53,7 @@ web (max 900 px wide for screenshots) and keep PNG:
 python3 - <<'PY'
 from PIL import Image
 import os
-src = "../SudokuNoAdds"
+src = "../SudokuNoAds"
 out = "images"
 icon = Image.open(f"{src}/Publish/CreativeAssets/final/sudoku_icon_1024.png").convert("RGB")
 icon.resize((512, 512), Image.LANCZOS).save(f"{out}/icon.png", "PNG", optimize=True)
