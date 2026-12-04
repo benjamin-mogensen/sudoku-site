@@ -11,8 +11,11 @@ external fonts, CDNs or third-party requests of any kind.
 
 Source of truth for the wording lives in the private
 [`SudokuNoAds`](https://github.com/benjamin-mogensen/SudokuNoAds) repo:
-`docs/privacy-policy.md` and `docs/app-store-submission.md`. Update this site whenever the app's
-behaviour or policy changes, and keep the App Store privacy answers in step with it.
+`Publish/Privacy/PrivacyPolicy.md` (policy), `Publish/Metadata/AppStoreConnect.md` (listing copy) and
+`Publish/Metadata/AppPrivacyAnswers.md` (privacy answers). `Publish/Web/` there holds readable copies
+of `index.html` and `support.html` — this repository is authoritative, so refresh those copies after
+changing a page here. Update this site whenever the app's behaviour or policy changes, and keep the
+App Store privacy answers in step with it.
 
 ## Files
 
