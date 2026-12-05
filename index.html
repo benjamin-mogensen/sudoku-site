@@ -65,7 +65,13 @@
     box-shadow: 0 12px 30px var(--shadow); scroll-snap-align: center;
     background: var(--card);
   }
-  .soon { margin: 2rem auto 0; max-width: 34rem; color: var(--ink-soft); font-size: .95rem; }
+  .cta { margin: 2.25rem auto 0; }
+  .store {
+    display: inline-block; padding: .8rem 1.65rem; border-radius: 999px;
+    background: var(--ink); color: var(--paper); font-weight: 600; text-decoration: none;
+    box-shadow: 0 10px 24px var(--shadow);
+  }
+  .store:hover, .store:focus-visible { background: var(--link); color: var(--paper); }
   .links { margin-top: 2.5rem; display: flex; gap: 1.75rem; justify-content: center; flex-wrap: wrap; }
   a { color: var(--link); }
   .links a {
@@ -101,9 +107,7 @@
       <img src="images/04-records.png" alt="Records screen listing best time, recent average and completed count per difficulty" loading="lazy" width="900" height="1957">
     </div>
 
-    <p class="soon">In final preparation for the App Store. The download link will appear here once
-    the app is available.</p>
-    <!-- TODO: add the App Store product link here once the app has an App Store ID. -->
+    <p class="cta"><a class="store" href="https://apps.apple.com/app/id6842625247">Get Sudoku – No Ads! on the App Store</a></p>
 
     <nav class="links" aria-label="Site">
       <a href="support.html">Support</a>

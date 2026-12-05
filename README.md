@@ -34,9 +34,10 @@ App Store privacy answers in step with it.
 - **Support address.** `ben.ryder.mogensen@icloud.com` is published as a `mailto:` link on
   `support.html` and in the Contact section of `privacy.html`. If the address changes, update those
   two pages and the copy in the app repo (`Publish/Privacy/PrivacyPolicy.md` / `.html`).
-- **TODO — App Store link.** The app has no App Store ID yet. `index.html` states that the download
-  link will appear once the app is available, and carries a `TODO` comment for the real product URL.
-  Do not add an App Store badge until the app exists.
+- **App Store link — done.** The app is live at
+  <https://apps.apple.com/app/id6842625247> (App Store ID `6842625247`), and `index.html` links the
+  listing with a plain text button. Apple's badge artwork can replace it whenever it is downloaded
+  from Apple's marketing resources; do not redraw the badge.
 
 ## Deploying
 
