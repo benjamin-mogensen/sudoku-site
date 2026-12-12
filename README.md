@@ -25,9 +25,13 @@ App Store privacy answers in step with it.
 | `support.html` | App Store "Support URL" — contact route and FAQ |
 | `privacy.html` | App Store "Privacy Policy URL" — the policy from `docs/privacy-policy.md` |
 | `images/icon.png` | 512×512 app icon, downscaled from `Publish/CreativeAssets/final/sudoku_icon_1024.png` |
-| `images/01-game.png` | Screenshot: puzzle in progress (900 px wide, from `Publish/Screenshots/iphone-6.3/`) |
-| `images/03-victory.png` | Screenshot: victory card with best time |
-| `images/04-records.png` | Screenshot: records per difficulty |
+| `images/01-game.png` | Screenshot: puzzle in progress with the Notes, Hint, Erase, Undo and Redo toolbar (900 px wide, from `Publish/Screenshots/iphone-6.3/`) |
+| `images/02-home.png` | Screenshot: home with the five tiers, Start and today's daily puzzle card |
+| `images/04-records.png` | Screenshot: records with the daily streak block above the per-tier rows |
+
+The numbers match the game repo's screenshot set, which has six shots; the site shows three, so `03`
+and `05`–`06` are absent here on purpose. The pages describe 1.2 — teaching hints, smart notes and the
+daily puzzle — and the policy lists the five local save files that version writes.
 
 ## Known gaps
 
@@ -61,7 +65,7 @@ src = "../SudokuNoAds"
 out = "images"
 icon = Image.open(f"{src}/Publish/CreativeAssets/final/sudoku_icon_1024.png").convert("RGB")
 icon.resize((512, 512), Image.LANCZOS).save(f"{out}/icon.png", "PNG", optimize=True)
-for name in ("01-game", "03-victory", "04-records"):
+for name in ("01-game", "02-home", "04-records"):
     im = Image.open(f"{src}/Publish/Screenshots/iphone-6.3/iphone-6.3_{name}.png").convert("RGB")
     w, h = im.size
     im.resize((900, round(h * 900 / w)), Image.LANCZOS).save(f"{out}/{name}.png", "PNG", optimize=True)

@@ -71,7 +71,7 @@
     </div>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 2 December 2026</p>
+    <p class="updated">Last updated: 11 December 2026</p>
 
     <p><strong>Sudoku – No Ads!</strong> is a paid, offline Sudoku game for iPhone and iPad. This
     policy explains what the app does with your information. It is short, because the app collects
@@ -90,15 +90,24 @@
     </div>
 
     <h2>What the app stores</h2>
-    <p>The app writes three small files into its private Application Support folder on your device:</p>
+    <p>The app writes five small files into its private Application Support folder on your device:</p>
     <ul class="files">
       <li><strong>active-game.json</strong> — the puzzle you are currently solving, your entries,
       notes, and elapsed time.</li>
       <li><strong>records.json</strong> — your completed games, best times per difficulty, and
       completion counts.</li>
-      <li><strong>settings.json</strong> — appearance and gameplay preferences.</li>
+      <li><strong>settings.json</strong> — appearance and gameplay preferences, such as highlighting
+      and haptics.</li>
+      <li><strong>cycle-state.json</strong> — your place in this device's rotation through the bundled
+      puzzles, so the next puzzle you start is not a repeat of a recent one.</li>
+      <li><strong>daily.json</strong> — the dates of daily puzzles you have solved, plus your current
+      and best streak. The history is trimmed to a rolling two years, so the file stays small.</li>
     </ul>
-    <p>These files never leave the device. They are not sent to the developer or any third party.</p>
+    <p>The app also keeps two values in its own preferences: how many puzzles you have completed, and
+    which version of the app last offered the App Store rating prompt. They exist only so the prompt
+    is shown at most once per version.</p>
+    <p>None of this ever leaves the device. It is not sent to the developer or any third party, and
+    there is no sync service or account behind it.</p>
 
     <h2>Network access</h2>
     <p>The app contains no networking code. It cannot contact a server, load remote content, or send
@@ -119,8 +128,8 @@
 
     <h2>Your choices</h2>
     <ul class="files">
-      <li><strong>Reset records and progress</strong> in Settings erases the active puzzle, records,
-      and preferences on the device.</li>
+      <li><strong>Reset records and progress</strong> in Settings erases the active puzzle, your
+      records, your daily streak, your preferences and the rating-prompt record on the device.</li>
       <li>Deleting the app removes all locally stored app data.</li>
       <li>The bundled puzzle collection is part of the app and is not affected by a reset.</li>
     </ul>
